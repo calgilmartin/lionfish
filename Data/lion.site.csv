@@ -1,0 +1,40 @@
+year,site,depth,per.quad,per.hec,per.h,per.q
+2014,XL,20,0,0,1,1
+2014,XL,60,22,880,881,23
+2014,XL,30,1,40,41,2
+2014,XL,60,29,1160,1161,30
+2014,North Northeast,30,0,0,1,1
+2014,North Northeast,60,3,120,121,4
+2014,North Northeast,30,0,0,1,1
+2014,Reel Sticky,20,0,0,1,1
+2014,Reel Sticky,30,0,0,1,1
+2014,Reel Sticky,60,0,0,1,1
+2014,Dark Slime,20,0,0,1,1
+2014,Dark Slime,30,0,0,1,1
+2014,Dark Slime,20,0,0,1,1
+2014,Dark Slime,30,0,0,1,1
+2014,Dark Slime,60,1,40,41,2
+2014,Angel,20,0,0,1,1
+2014,Angel,30,0,0,1,1
+2014,Angel,60,0,0,1,1
+2014,Tiger,30,0,0,1,1
+2014,Tiger,20,0,0,1,1
+2014,Tiger,60,16,640,641,17
+2019,Reel Sticky,20,0,0,1,1
+2019,Dark Slime,20,0,0,1,1
+2019,Angel,20,0,0,1,1
+2019,North Northeast,20,0,0,1,1
+2019,Tiger,20,0,0,1,1
+2019,XL,20,1,40,41,2
+2019,Angel,30,1,40,41,2
+2019,Tiger,30,0,0,1,1
+2019,Dark Slime,30,0,0,1,1
+2019,Reel Sticky,30,0,0,1,1
+2019,North Northeast,30,3,120,121,4
+2019,XL,30,1,40,41,2
+2019,XL,60,3,120,121,4
+2019,Tiger,60,20,800,801,21
+2019,North Northeast,60,10,400,401,11
+2019,Angel,60,1,40,41,2
+2019,Dark Slime,60,1,40,41,2
+2019,Reel Sticky,60,6,240,241,7
